@@ -1,10 +1,10 @@
-﻿# Excalidraw Pro Guide
+﻿# Excalidraw Guide
 
 A beautiful, visual-first, advanced guide to mastering **Excalidraw** — including best practices, the two built-in AI modes, prompt engineering, and powerful agentic workflows with Claude, Cursor, and MCP.
 
 ## 🚀 Live Demo
 
-**https://rajpaul8.github.io/excalidraw-pro-guide**
+**https://rajpaul8.github.io/Excalidraw-Guide**
 
 ## Features
 
